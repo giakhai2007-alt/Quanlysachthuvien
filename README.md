@@ -13,3 +13,5 @@
 - File: Sach.java (thuộc tính private, getter/setter, kiểm tra hợp lệ, constructor), Test.java
 - Bài thực hành tuần 9: Kế thừa (sách giáo khoa, sách tham khảo)
 - Thư mục tuan9: Sach.java (lớp cha), SachGiaoKhoa.java, SachThamKhao.java, Test.java (menu quản lý danh sách, tính thành tiền, lọc theo nhà xuất bản)
+- Bài thực hành tuần 10: Tính chất trừu tượng trong OOP
+- Thư mục tuan10: IThanhTien.java (interface), Sach.java (lớp trừu tượng), SachGiaoKhoa.java, SachThamKhao.java, DSSach.java (thêm, xóa, cập nhật, thống kê), Test.java
