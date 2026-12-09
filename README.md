@@ -15,3 +15,5 @@
 - Thư mục tuan9: Sach.java (lớp cha), SachGiaoKhoa.java, SachThamKhao.java, Test.java (menu quản lý danh sách, tính thành tiền, lọc theo nhà xuất bản)
 - Bài thực hành tuần 10: Tính chất trừu tượng trong OOP
 - Thư mục tuan10: IThanhTien.java (interface), Sach.java (lớp trừu tượng), SachGiaoKhoa.java, SachThamKhao.java, DSSach.java (thêm, xóa, cập nhật, thống kê), Test.java
+- Bài thực hành tuần 11: Tính chất đa hình trong OOP
+- Thư mục tuan11: DSSach.java (3 phiên bản themSach, tongTien), Test.java (menu), Sach.java, SachGiaoKhoa.java, SachThamKhao.java, IThanhTien.java
